@@ -4,7 +4,7 @@
   "name": "Native SDK",
   "description": "C and C++ compilers, build systems, debuggers and package tools.",
   "version": "26.04",
-  "image": "ghcr.io/containerpak/sdk-native@sha256:50e40b2e1e350c9080375d578a281205cfd66121c3eb0ed08f12ea2ee5d26efb",
+  "image": "ghcr.io/containerpak/sdk-native@sha256:18b61c78ee5babf33b758a4affb9a49efbdee9f8b0c791194ff14461010702cc",
   "binaries": [
     "/usr/bin/cc",
     "/usr/bin/c++",
